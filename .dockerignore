@@ -1,0 +1,13 @@
+.git
+.github
+.env*
+*.pem
+*.key
+*.pfx
+node_modules
+.venv
+data
+docs
+reports
+tests
+**/__pycache__

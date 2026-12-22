@@ -1,0 +1,65 @@
+{
+ "one wrong digit in the total": {
+  "tried": 192,
+  "approved_rules_only": 6,
+  "bad_rules_only": 0,
+  "approved_full": 0,
+  "bad_full": 0
+ },
+ "a line is skipped": {
+  "tried": 192,
+  "approved_rules_only": 0,
+  "bad_rules_only": 0,
+  "approved_full": 0,
+  "bad_full": 0
+ },
+ "a line is skipped and the sums are adjusted to fit": {
+  "tried": 192,
+  "approved_rules_only": 0,
+  "bad_rules_only": 0,
+  "approved_full": 0,
+  "bad_full": 0
+ },
+ "quantities of two lines are swapped": {
+  "tried": 188,
+  "approved_rules_only": 0,
+  "bad_rules_only": 0,
+  "approved_full": 0,
+  "bad_full": 0
+ },
+ "subtotal and total are swapped": {
+  "tried": 192,
+  "approved_rules_only": 0,
+  "bad_rules_only": 0,
+  "approved_full": 0,
+  "bad_full": 0
+ },
+ "the bank account is left out": {
+  "tried": 192,
+  "approved_rules_only": 0,
+  "bad_rules_only": 0,
+  "approved_full": 0,
+  "bad_full": 0
+ },
+ "the order number is left out": {
+  "tried": 180,
+  "approved_rules_only": 0,
+  "bad_rules_only": 0,
+  "approved_full": 0,
+  "bad_full": 0
+ },
+ "a different order number is invented": {
+  "tried": 192,
+  "approved_rules_only": 0,
+  "bad_rules_only": 0,
+  "approved_full": 0,
+  "bad_full": 0
+ },
+ "ordered prices are reported instead of printed ones": {
+  "tried": 60,
+  "approved_rules_only": 60,
+  "bad_rules_only": 48,
+  "approved_full": 0,
+  "bad_full": 0
+ }
+}

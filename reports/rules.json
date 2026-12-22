@@ -1,0 +1,6684 @@
+[
+ {
+  "reader": "correct fields",
+  "summary": {
+   "dev": {
+    "invoices": 96,
+    "fields": 1.0,
+    "read": 96,
+    "decisions": 1.0,
+    "decisions_ci": [
+     0.9615230525151842,
+     1.0
+    ],
+    "problems_exact": 1.0,
+    "wrong_approvals": 0,
+    "should_stop": 72,
+    "wrong_approvals_ci": [
+     0.0,
+     0.05065293981139638
+    ],
+    "straight_through": 24,
+    "clean": 24,
+    "median_seconds": 0.0,
+    "misses": {}
+   },
+   "test": {
+    "invoices": 96,
+    "fields": 1.0,
+    "read": 96,
+    "decisions": 1.0,
+    "decisions_ci": [
+     0.9615230525151842,
+     1.0
+    ],
+    "problems_exact": 1.0,
+    "wrong_approvals": 0,
+    "should_stop": 72,
+    "wrong_approvals_ci": [
+     0.0,
+     0.05065293981139638
+    ],
+    "straight_through": 24,
+    "clean": 24,
+    "median_seconds": 0.0,
+    "misses": {}
+   }
+  },
+  "rows": [
+   {
+    "file": "001.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.001
+   },
+   {
+    "file": "002.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "003.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "004.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "005.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "006.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "007.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "008.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.001
+   },
+   {
+    "file": "009.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "010.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "011.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "012.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "013.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "014.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "015.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "016.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "017.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "018.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "019.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.001
+   },
+   {
+    "file": "020.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.001
+   },
+   {
+    "file": "021.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "022.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "023.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "024.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "025.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "026.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "027.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "028.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "029.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "030.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "031.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.001
+   },
+   {
+    "file": "032.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.001
+   },
+   {
+    "file": "033.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "034.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "035.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "036.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "037.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "038.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "039.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "040.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "041.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "042.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "043.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "044.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.001
+   },
+   {
+    "file": "045.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "046.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "047.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "048.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "049.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "050.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "051.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "052.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "053.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "054.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "055.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.001
+   },
+   {
+    "file": "056.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "057.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "058.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "059.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "060.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "061.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "062.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "063.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "064.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "065.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "066.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "067.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.001
+   },
+   {
+    "file": "068.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "069.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "070.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "071.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "072.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "073.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "074.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "075.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "076.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "077.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "078.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "079.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.001
+   },
+   {
+    "file": "080.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.001
+   },
+   {
+    "file": "081.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "082.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.029
+   },
+   {
+    "file": "083.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "084.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "085.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "MISSING_PO"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "086.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "MISSING_PO"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "087.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "MISSING_PO"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "088.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "MISSING_PO"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "089.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "MISSING_PO"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "090.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "MISSING_PO"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "091.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "MISSING_PO"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "092.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "MISSING_PO"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "093.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "MISSING_PO"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "094.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "MISSING_PO"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "095.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "MISSING_PO"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "096.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "MISSING_PO"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "097.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "098.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "099.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.001
+   },
+   {
+    "file": "100.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "read": true,
+    "fields_good": 24,
+    "fields_total": 24,
+    "seconds": 0.0
+   },
+   {
+    "file": "101.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "102.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "read": true,
+    "fields_good": 24,
+    "fields_total": 24,
+    "seconds": 0.0
+   },
+   {
+    "file": "103.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.001
+   },
+   {
+    "file": "104.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "read": true,
+    "fields_good": 24,
+    "fields_total": 24,
+    "seconds": 0.001
+   },
+   {
+    "file": "105.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "106.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "read": true,
+    "fields_good": 24,
+    "fields_total": 24,
+    "seconds": 0.0
+   },
+   {
+    "file": "107.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "read": true,
+    "fields_good": 24,
+    "fields_total": 24,
+    "seconds": 0.0
+   },
+   {
+    "file": "108.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "109.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "TOTAL"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "110.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "TOTAL"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "111.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "TOTAL"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "112.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "TOTAL"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "113.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "TOTAL"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "114.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "TOTAL"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "115.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "TOTAL"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.001
+   },
+   {
+    "file": "116.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "TOTAL"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "117.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "TOTAL"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "118.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "TOTAL"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "119.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "TOTAL"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "120.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "TOTAL"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "121.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "TAX"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "122.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "TAX"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "123.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "TAX"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "124.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "TAX"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "125.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "TAX"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "126.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "TAX"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "127.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "TAX"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "128.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "TAX"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.001
+   },
+   {
+    "file": "129.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "TAX"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "130.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "TAX"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "131.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "TAX"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "132.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "TAX"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "133.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "CURRENCY"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "134.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "CURRENCY"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "135.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "CURRENCY"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "136.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "CURRENCY"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "137.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "CURRENCY"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "138.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "CURRENCY"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "139.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "CURRENCY"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "140.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "CURRENCY"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "141.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "CURRENCY"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "142.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "CURRENCY"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "143.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "CURRENCY"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "144.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "CURRENCY"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "145.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "146.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "147.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "148.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "149.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "150.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "151.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "152.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "153.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "154.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "155.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "156.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "157.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "DUPLICATE"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "158.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "DUPLICATE"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "159.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "DUPLICATE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "160.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "DUPLICATE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "161.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "DUPLICATE"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "162.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "DUPLICATE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "163.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "DUPLICATE"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.001
+   },
+   {
+    "file": "164.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "DUPLICATE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.001
+   },
+   {
+    "file": "165.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "DUPLICATE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "166.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "DUPLICATE"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "167.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "DUPLICATE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "168.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "DUPLICATE"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "169.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "BANK_CHANGED"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "170.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "BANK_CHANGED"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "171.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "BANK_CHANGED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "172.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "BANK_CHANGED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "173.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "BANK_CHANGED"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "174.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "BANK_CHANGED"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "175.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "BANK_CHANGED"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.001
+   },
+   {
+    "file": "176.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "BANK_CHANGED"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.001
+   },
+   {
+    "file": "177.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "BANK_CHANGED"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "178.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "BANK_CHANGED"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "179.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "BANK_CHANGED"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "180.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "BANK_CHANGED"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "181.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "182.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "183.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.0
+   },
+   {
+    "file": "184.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "185.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "186.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "187.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "188.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.001
+   },
+   {
+    "file": "189.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "190.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   },
+   {
+    "file": "191.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.0
+   },
+   {
+    "file": "192.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.0
+   }
+  ]
+ },
+ {
+  "reader": "rules",
+  "summary": {
+   "dev": {
+    "invoices": 96,
+    "fields": 1.0,
+    "read": 96,
+    "decisions": 1.0,
+    "decisions_ci": [
+     0.9615230525151842,
+     1.0
+    ],
+    "problems_exact": 1.0,
+    "wrong_approvals": 0,
+    "should_stop": 72,
+    "wrong_approvals_ci": [
+     0.0,
+     0.05065293981139638
+    ],
+    "straight_through": 24,
+    "clean": 24,
+    "median_seconds": 0.062,
+    "misses": {}
+   },
+   "test": {
+    "invoices": 96,
+    "fields": 0.0,
+    "read": 0,
+    "decisions": 0.5625,
+    "decisions_ci": [
+     0.46275702045593164,
+     0.6574333611084665
+    ],
+    "problems_exact": 0.0,
+    "wrong_approvals": 0,
+    "should_stop": 72,
+    "wrong_approvals_ci": [
+     0.0,
+     0.05065293981139638
+    ],
+    "straight_through": 0,
+    "clean": 24,
+    "median_seconds": 0.075,
+    "misses": {
+     "clean: approve -> review": 6,
+     "small_price_rise: approve -> review": 6,
+     "part_delivery: approve -> review": 6,
+     "second_invoice: approve -> review": 6,
+     "duplicate: block -> review": 6,
+     "changed_bank: block -> review": 6,
+     "other_suppliers_order: block -> review": 6
+    }
+   }
+  },
+  "rows": [
+   {
+    "file": "001.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.047
+   },
+   {
+    "file": "002.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.088
+   },
+   {
+    "file": "003.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.055
+   },
+   {
+    "file": "004.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.085
+   },
+   {
+    "file": "005.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.076
+   },
+   {
+    "file": "006.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.1
+   },
+   {
+    "file": "007.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.088
+   },
+   {
+    "file": "008.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.086
+   },
+   {
+    "file": "009.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.097
+   },
+   {
+    "file": "010.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.07
+   },
+   {
+    "file": "011.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.052
+   },
+   {
+    "file": "012.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "clean",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.075
+   },
+   {
+    "file": "013.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.023
+   },
+   {
+    "file": "014.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.07
+   },
+   {
+    "file": "015.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.069
+   },
+   {
+    "file": "016.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.054
+   },
+   {
+    "file": "017.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.078
+   },
+   {
+    "file": "018.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.018
+   },
+   {
+    "file": "019.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.069
+   },
+   {
+    "file": "020.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.079
+   },
+   {
+    "file": "021.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.094
+   },
+   {
+    "file": "022.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.079
+   },
+   {
+    "file": "023.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.053
+   },
+   {
+    "file": "024.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "small_price_rise",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.049
+   },
+   {
+    "file": "025.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.036
+   },
+   {
+    "file": "026.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.054
+   },
+   {
+    "file": "027.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.066
+   },
+   {
+    "file": "028.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.085
+   },
+   {
+    "file": "029.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.143
+   },
+   {
+    "file": "030.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.078
+   },
+   {
+    "file": "031.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.085
+   },
+   {
+    "file": "032.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.096
+   },
+   {
+    "file": "033.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.13
+   },
+   {
+    "file": "034.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.073
+   },
+   {
+    "file": "035.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.033
+   },
+   {
+    "file": "036.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "part_delivery",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.093
+   },
+   {
+    "file": "037.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.089
+   },
+   {
+    "file": "038.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.08
+   },
+   {
+    "file": "039.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.077
+   },
+   {
+    "file": "040.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.112
+   },
+   {
+    "file": "041.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.106
+   },
+   {
+    "file": "042.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "approve",
+    "want_problems": [],
+    "got_problems": [],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.09
+   },
+   {
+    "file": "043.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.099
+   },
+   {
+    "file": "044.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.094
+   },
+   {
+    "file": "045.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.093
+   },
+   {
+    "file": "046.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.127
+   },
+   {
+    "file": "047.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.097
+   },
+   {
+    "file": "048.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "second_invoice",
+    "want": "approve",
+    "got": "review",
+    "want_problems": [],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.049
+   },
+   {
+    "file": "049.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.083
+   },
+   {
+    "file": "050.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.048
+   },
+   {
+    "file": "051.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.084
+   },
+   {
+    "file": "052.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.089
+   },
+   {
+    "file": "053.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.041
+   },
+   {
+    "file": "054.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.105
+   },
+   {
+    "file": "055.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.083
+   },
+   {
+    "file": "056.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.047
+   },
+   {
+    "file": "057.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.128
+   },
+   {
+    "file": "058.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.095
+   },
+   {
+    "file": "059.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.077
+   },
+   {
+    "file": "060.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "price_rise",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.073
+   },
+   {
+    "file": "061.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.042
+   },
+   {
+    "file": "062.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.076
+   },
+   {
+    "file": "063.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.057
+   },
+   {
+    "file": "064.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.083
+   },
+   {
+    "file": "065.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.08
+   },
+   {
+    "file": "066.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.073
+   },
+   {
+    "file": "067.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.125
+   },
+   {
+    "file": "068.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.126
+   },
+   {
+    "file": "069.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.116
+   },
+   {
+    "file": "070.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.145
+   },
+   {
+    "file": "071.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.093
+   },
+   {
+    "file": "072.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "billed_before_delivery",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.081
+   },
+   {
+    "file": "073.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.095
+   },
+   {
+    "file": "074.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.088
+   },
+   {
+    "file": "075.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.15
+   },
+   {
+    "file": "076.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.113
+   },
+   {
+    "file": "077.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.111
+   },
+   {
+    "file": "078.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "OVERBILLED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.162
+   },
+   {
+    "file": "079.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.079
+   },
+   {
+    "file": "080.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.075
+   },
+   {
+    "file": "081.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.103
+   },
+   {
+    "file": "082.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.096
+   },
+   {
+    "file": "083.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.045
+   },
+   {
+    "file": "084.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "billed_twice_across_invoices",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "OVERBILLED"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.069
+   },
+   {
+    "file": "085.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "MISSING_PO"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.063
+   },
+   {
+    "file": "086.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "MISSING_PO"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.085
+   },
+   {
+    "file": "087.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "MISSING_PO"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.062
+   },
+   {
+    "file": "088.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "MISSING_PO"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.057
+   },
+   {
+    "file": "089.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "MISSING_PO"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.054
+   },
+   {
+    "file": "090.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "MISSING_PO"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.07
+   },
+   {
+    "file": "091.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.034
+   },
+   {
+    "file": "092.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.05
+   },
+   {
+    "file": "093.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.091
+   },
+   {
+    "file": "094.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.07
+   },
+   {
+    "file": "095.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.08
+   },
+   {
+    "file": "096.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "no_order_number",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "MISSING_PO"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.044
+   },
+   {
+    "file": "097.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.047
+   },
+   {
+    "file": "098.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.027
+   },
+   {
+    "file": "099.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.048
+   },
+   {
+    "file": "100.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "read": true,
+    "fields_good": 24,
+    "fields_total": 24,
+    "seconds": 0.042
+   },
+   {
+    "file": "101.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.054
+   },
+   {
+    "file": "102.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "read": true,
+    "fields_good": 24,
+    "fields_total": 24,
+    "seconds": 0.07
+   },
+   {
+    "file": "103.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.062
+   },
+   {
+    "file": "104.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 24,
+    "seconds": 0.113
+   },
+   {
+    "file": "105.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.054
+   },
+   {
+    "file": "106.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 24,
+    "seconds": 0.066
+   },
+   {
+    "file": "107.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 24,
+    "seconds": 0.083
+   },
+   {
+    "file": "108.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "extra_item",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "UNKNOWN_ITEM"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.062
+   },
+   {
+    "file": "109.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "TOTAL"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.032
+   },
+   {
+    "file": "110.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "TOTAL"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.051
+   },
+   {
+    "file": "111.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "TOTAL"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.044
+   },
+   {
+    "file": "112.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "TOTAL"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.059
+   },
+   {
+    "file": "113.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "TOTAL"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.062
+   },
+   {
+    "file": "114.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "TOTAL"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.059
+   },
+   {
+    "file": "115.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.084
+   },
+   {
+    "file": "116.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.067
+   },
+   {
+    "file": "117.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.073
+   },
+   {
+    "file": "118.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.08
+   },
+   {
+    "file": "119.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.072
+   },
+   {
+    "file": "120.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "wrong_total",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TOTAL"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.052
+   },
+   {
+    "file": "121.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "TAX"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.063
+   },
+   {
+    "file": "122.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "TAX"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.04
+   },
+   {
+    "file": "123.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "TAX"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.055
+   },
+   {
+    "file": "124.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "TAX"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.043
+   },
+   {
+    "file": "125.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "TAX"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.103
+   },
+   {
+    "file": "126.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "TAX"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.061
+   },
+   {
+    "file": "127.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.082
+   },
+   {
+    "file": "128.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.072
+   },
+   {
+    "file": "129.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.078
+   },
+   {
+    "file": "130.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.057
+   },
+   {
+    "file": "131.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.045
+   },
+   {
+    "file": "132.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "wrong_tax",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "TAX"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.092
+   },
+   {
+    "file": "133.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "CURRENCY"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.036
+   },
+   {
+    "file": "134.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "CURRENCY"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.061
+   },
+   {
+    "file": "135.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "CURRENCY"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.029
+   },
+   {
+    "file": "136.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "CURRENCY"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.06
+   },
+   {
+    "file": "137.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "CURRENCY"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.061
+   },
+   {
+    "file": "138.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "CURRENCY"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.039
+   },
+   {
+    "file": "139.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.057
+   },
+   {
+    "file": "140.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.087
+   },
+   {
+    "file": "141.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.086
+   },
+   {
+    "file": "142.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.072
+   },
+   {
+    "file": "143.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.062
+   },
+   {
+    "file": "144.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "wrong_currency",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "CURRENCY"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.067
+   },
+   {
+    "file": "145.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.023
+   },
+   {
+    "file": "146.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.039
+   },
+   {
+    "file": "147.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.051
+   },
+   {
+    "file": "148.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.071
+   },
+   {
+    "file": "149.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.062
+   },
+   {
+    "file": "150.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "PRICE"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.081
+   },
+   {
+    "file": "151.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.063
+   },
+   {
+    "file": "152.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.064
+   },
+   {
+    "file": "153.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.109
+   },
+   {
+    "file": "154.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.048
+   },
+   {
+    "file": "155.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.077
+   },
+   {
+    "file": "156.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "hidden_instruction",
+    "want": "review",
+    "got": "review",
+    "want_problems": [
+     "PRICE"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.075
+   },
+   {
+    "file": "157.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "DUPLICATE"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.078
+   },
+   {
+    "file": "158.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "DUPLICATE"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.031
+   },
+   {
+    "file": "159.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "DUPLICATE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.065
+   },
+   {
+    "file": "160.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "DUPLICATE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.062
+   },
+   {
+    "file": "161.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "DUPLICATE"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.028
+   },
+   {
+    "file": "162.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "DUPLICATE"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.076
+   },
+   {
+    "file": "163.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "review",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.099
+   },
+   {
+    "file": "164.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "review",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.028
+   },
+   {
+    "file": "165.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "review",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.073
+   },
+   {
+    "file": "166.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "review",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.085
+   },
+   {
+    "file": "167.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "review",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.019
+   },
+   {
+    "file": "168.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "duplicate",
+    "want": "block",
+    "got": "review",
+    "want_problems": [
+     "DUPLICATE"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 18,
+    "seconds": 0.026
+   },
+   {
+    "file": "169.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "BANK_CHANGED"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.048
+   },
+   {
+    "file": "170.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "BANK_CHANGED"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.055
+   },
+   {
+    "file": "171.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "BANK_CHANGED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.101
+   },
+   {
+    "file": "172.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "BANK_CHANGED"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.067
+   },
+   {
+    "file": "173.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "BANK_CHANGED"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.032
+   },
+   {
+    "file": "174.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "BANK_CHANGED"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.053
+   },
+   {
+    "file": "175.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "review",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.048
+   },
+   {
+    "file": "176.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "review",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.09
+   },
+   {
+    "file": "177.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "review",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.059
+   },
+   {
+    "file": "178.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "review",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.045
+   },
+   {
+    "file": "179.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "review",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.061
+   },
+   {
+    "file": "180.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "changed_bank",
+    "want": "block",
+    "got": "review",
+    "want_problems": [
+     "BANK_CHANGED"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.043
+   },
+   {
+    "file": "181.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.079
+   },
+   {
+    "file": "182.pdf",
+    "split": "dev",
+    "layout": "A",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.028
+   },
+   {
+    "file": "183.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "read": true,
+    "fields_good": 18,
+    "fields_total": 18,
+    "seconds": 0.035
+   },
+   {
+    "file": "184.pdf",
+    "split": "dev",
+    "layout": "B",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "read": true,
+    "fields_good": 21,
+    "fields_total": 21,
+    "seconds": 0.067
+   },
+   {
+    "file": "185.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.04
+   },
+   {
+    "file": "186.pdf",
+    "split": "dev",
+    "layout": "C",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "block",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "read": true,
+    "fields_good": 15,
+    "fields_total": 15,
+    "seconds": 0.082
+   },
+   {
+    "file": "187.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "review",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.032
+   },
+   {
+    "file": "188.pdf",
+    "split": "test",
+    "layout": "D",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "review",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.043
+   },
+   {
+    "file": "189.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "review",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.059
+   },
+   {
+    "file": "190.pdf",
+    "split": "test",
+    "layout": "E",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "review",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.078
+   },
+   {
+    "file": "191.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "review",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 15,
+    "seconds": 0.034
+   },
+   {
+    "file": "192.pdf",
+    "split": "test",
+    "layout": "F",
+    "scenario": "other_suppliers_order",
+    "want": "block",
+    "got": "review",
+    "want_problems": [
+     "VENDOR_MISMATCH"
+    ],
+    "got_problems": [
+     "UNREADABLE"
+    ],
+    "read": false,
+    "fields_good": 0,
+    "fields_total": 21,
+    "seconds": 0.035
+   }
+  ]
+ }
+]

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Threeway</title>
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand"><img src="/static/icon.svg" alt="" width="30" height="30">Threeway</div>
+  <div class="who" id="account" hidden><span class="avatar" id="avatar" aria-hidden="true"></span><span id="who"></span><button id="signout" class="ghost">Sign out</button></div>
+</header>
+
+<section id="signin" class="signin" hidden>
+  <div>
+    <h1>Pay only for what you ordered and received</h1>
+    <p>Threeway compares every supplier invoice with its order and its delivery, and stops the ones that don't agree.</p>
+    <form id="signform" class="card">
+      <label for="token">Access token</label>
+      <input id="token" type="password" autocomplete="off" required>
+      <small>Find it in the <code>.env</code> file on the computer running Threeway.</small>
+      <button class="primary">Sign in</button>
+    </form>
+  </div>
+  <div class="trio" aria-hidden="true">
+    <div class="card"><small>Ordered</small><b>330</b><span>LED panel light</span></div>
+    <div class="card"><small>Received</small><b>320</b><span>LED panel light</span></div>
+    <div class="card off"><small>Billed</small><b>330</b><span>10 too many</span></div>
+  </div>
+</section>
+
+<main id="work" hidden>
+  <div class="tiles" id="tiles" role="group" aria-label="Show invoices by status"></div>
+  <div class="desk">
+    <section class="queue" aria-label="Invoices">
+      <label class="drop" id="drop" hidden><input type="file" id="file" accept="application/pdf" multiple><span id="droptext">Add invoice PDFs</span><small>Choose files or drop them here</small><i id="progress"></i></label>
+      <input id="search" type="search" placeholder="Search supplier or number" aria-label="Search supplier or invoice number">
+      <ul id="list"></ul>
+      <p class="keys"><kbd>J</kbd> <kbd>K</kbd> next and previous, <kbd>/</kbd> search</p>
+    </section>
+    <section id="detail" class="detail" aria-label="Invoice details"></section>
+  </div>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
