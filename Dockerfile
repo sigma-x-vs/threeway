@@ -7,7 +7,7 @@ RUN pip install --no-cache-dir --prefix=/install .
 FROM python:3.12-slim
 RUN useradd --create-home --uid 10001 threeway
 COPY --from=builder /install /usr/local
-WORKDIR /home/threeway
+WORKDIR /app
 USER threeway
 ENV HOST=0.0.0.0 THREEWAY_DATA=/data
 EXPOSE 8000
